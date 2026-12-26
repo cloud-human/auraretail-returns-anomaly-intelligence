@@ -1,0 +1,6 @@
+# Ignore environment secrets, caches, and generated outputs
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
